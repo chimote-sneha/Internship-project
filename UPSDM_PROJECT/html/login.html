@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidate Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("https://www.shutterstock.com/image-photo/book-stack-opened-on-desk-260nw-2318012963.jpg");
+            background-repeat: no-repeat;
+            background-size: 100%, 100%;
+           
+        }
+
+        .card img {
+            max-width: 100%;
+        }
+        .card{
+            opacity: 80%;
+            border-radius: 60px ;
+            border-color: blueviolet;
+            box-shadow: 500px;
+          
+        }
+
+        .card h5 {
+            color: #333;
+            font-weight: bold;
+            font-size: 30px;
+            background-image: linear-gradient(rgb(31, 225, 229), blueviolet);
+           
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .btn-primary {
+            background-color: #007bff;
+            border: none;
+        }
+
+        .text-muted {
+            font-size: 12px;
+        }
+        .p-4 {
+    padding: 3.5rem !important;
+}
+strong{
+    color: rgb(0, 0, 0);
+}
+.btn{
+    border-radius: 13px;
+    opacity: 100%;
+    background-color: rgb(11, 40, 118);
+    border-color: rgb(48, 155, 165);
+    color: white;
+}
+    </style>
+    <script>
+        function openWin() {
+          window.open("dashboard.html");
+        }
+        </script>
+</head>
+
+<body>
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+        <div class="card p-4 shadow" style="width: 400px; background-color: rgba(255, 255, 255, 0.9);">
+            <div class="text-center mb-3">
+                <img src="../html/upsdm_images/UPSDM_Logo 1.png" alt="Logo" style="width: 280px;"> <hr>
+                <h5>Candidate Login</h5>
+            </div>
+            <form>
+                <div class="mb-3">
+                    <label for="username" class="form-label"><strong>Username:</strong> </label>
+                    <input type="text" id="username" class="form-control" placeholder="Enter your username"requied>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label"><strong>Password:</strong></label>
+                    <input type="password" id="password" class="form-control" placeholder="Enter your password"requied>
+                </div>
+                <div class="mb-3">
+                    <label for="captcha" class="form-label"><strong>Captcha:</strong></label>
+                    <div class="input-group">
+                        <span class="input-group-text">3BE76D</span>
+                        <input type="text" id="captcha" class="form-control" placeholder="Enter captcha"requied>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary w-100" onclick="openWin()">Sign In</button>
+                <div class="text-center mt-3">
+                    <a href="home.html">Go to Website</a> | <a href="login.html">Forgot Password</a>
+                </div>
+            </form>
+            <div class="text-muted mt-3 text-center small">
+                <p>By logging in, you agree to abide by its Terms of Use. Violations may lead to restriction of
+                    privileges or disciplinary action.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
